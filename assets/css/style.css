@@ -1,0 +1,118 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url(../images/image-01.png);
+    background-position: right;
+    background-size: 36%;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    gap: 60px;
+}
+
+.container .text-box {
+    max-width: 50%;
+}
+
+.container .text-box h1 {
+    color: #110A3B;
+    font-size: 80px;
+}
+
+.container .text-box p {
+    color: #56555B;
+    font-size: 20px;
+}
+
+.container button, input[type="submit"] {
+    margin-top: 20px;
+    font-size: 18px;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 8px;
+    background: #0D0251;
+    color: #fff;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+
+input[type="submit"] {
+    margin-top: 0px;
+}
+
+.container .card {
+    background: linear-gradient(45deg, #ffffff33, #ffffffb9);
+    backdrop-filter: blur(16px);
+    padding: 40px 20px;
+    box-shadow: 1px 1px 16px #0000005b;
+    border-radius: 16px;
+    -webkit-border-radius: 16px;
+    -moz-border-radius: 16px;
+    -ms-border-radius: 16px;
+    -o-border-radius: 16px;
+}
+
+.container .card h2 {
+    color: #110A3B;
+    font-size: 40px;
+}
+
+.container .card p {
+    color: #56555B;
+    font-size: 20px;
+    margin-top: 8px;
+    max-width: 80%;
+}
+
+.container .card form {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 24px;
+}
+
+.container .card form .form-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.container .card form .form-item label {
+    color: #110A3B;
+    font-size: 20px;
+}
+
+.container .card form .form-item input {
+    border: 1px solid #56555B;
+    background-color: #fff;
+    height: 54px;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+
+.container .card .btns-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.container .card .btns-box button {
+    background-color: #4280EF;
+}
